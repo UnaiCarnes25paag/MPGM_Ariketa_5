@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable bmi
+drawable developer
+drawable helloworld_svg
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable inches
+drawable tu_primer_programa_en_java_hello_world
+id image_view_project_icon
+id recycler_view_project
+id text_view_project_description
+id text_view_project_title
+layout activity_main
+layout item_project
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Ariketa5_Section8
+style Theme.Ariketa5_Section8
+xml backup_rules
+xml data_extraction_rules
